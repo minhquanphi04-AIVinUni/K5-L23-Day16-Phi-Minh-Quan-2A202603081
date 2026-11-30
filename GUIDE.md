@@ -2,7 +2,8 @@
 
 **Tên nhóm:** Phi Minh Quan-2A202603081  
 **Tên thành viên:** 
-| Đinh Quang Thắng | 2A202603152* |
+|---|---|---|
+| Đinh Quang Thắng | 2A202603152 |
 | Nguyễn Văn Hùng | 2A202603097 | 
 | Thạch Trung Đức | 2A202603141 |
 | Phí Minh Quân | 2A202603081 |
