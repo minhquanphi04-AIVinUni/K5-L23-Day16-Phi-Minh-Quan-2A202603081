@@ -1,1 +1,3 @@
 criterion_id,description,required_evidence,pass_condition,fail_condition
+C1,Có va chạm vật lý hoặc phương tiện ngã đổ,Xem diễn biến trong clip; đối chiếu chuỗi frame theo thời gian,Quan sát được phương tiện va chạm hoặc ngã đổ theo tình huống cần tìm,"Chỉ di chuyển, tránh nhau, phanh hoặc đứng yên mà không có va chạm/ngã đổ"
+C2,Phân biệt sự kiện với cảnh giao thông dễ gây nhầm,Đối chiếu bối cảnh và diễn biến; không dùng riêng điểm CLIP hoặc ngưỡng dừng,"Nội dung xác nhận C1 qua diễn biến; không chỉ do ánh đèn, xe dừng hoặc kẹt xe","Chỉ có ánh sáng, kẹt xe hoặc xe dừng, không có sự kiện đáp ứng C1"

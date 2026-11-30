@@ -1,1 +1,6 @@
 member_id,member_name,task,deliverable,status,reference
+M1,Đinh Quang Thắng,"Chuẩn bị kho 20 video và manifest nguồn, quyền sử dụng, checksum",data_manifest.csv,completed,data_manifest.csv
+M2,Lê Văn Trung Tính,Tách 30 frame/clip và kiểm tra đủ 600 frame của kho dữ liệu,scripts/extract_frames.py,completed,scripts/extract_frames.py
+M3,Nguyễn Văn Hùng,Chạy baseline quét tuần tự và đối chứng trên ba danh sách 10 clip đã chốt,scripts/run_clip_experiment.py,completed,scripts/run_clip_experiment.py; scripts/ket_qua_cac_lan_chay.txt
+M4,Phí Minh Quân,"Thiết kế cách chọn frame ưu tiên, ngưỡng dừng tùy chỉnh và đo số frame/thời gian",scripts/run_clip_experiment.py,completed,scripts/run_clip_experiment.py; scripts/ket_qua_cac_lan_chay.txt
+M5,Thạch Minh Vương,"Tổng hợp xác minh từ hồ sơ đã có, bảng Top 5, phân tích và báo cáo",README.md; evidence/*.csv,completed,README.md; evidence/review_log.csv; evidence/selected.csv; evidence/error_analysis.csv
