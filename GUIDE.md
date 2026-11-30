@@ -1,8 +1,12 @@
 # Thuyết minh ý tưởng: Tìm clip tai nạn bằng CLIP với cách chọn frame theo nhánh ưu tiên
 
 **Tên nhóm:** Phi Minh Quan-2A202603081  
-**Tên thành viên:** Đinh Quang Thắng; Lê Văn Trung Tính; Nguyễn Văn Hùng; Phí Minh Quân; Thạch Minh Vương.
-
+**Tên thành viên:** 
+| Đinh Quang Thắng | 2A202603152* |
+| Nguyễn Văn Hùng | 2A202603097 | 
+| Thạch Trung Đức | 2A202603141 |
+| Phí Minh Quân | 2A202603081 |
+| Lê Văn Trung Tính | 2A202603145 |
 ### 1. Bài toán đặt ra
 
 Tìm kiếm tình huống tai nạn trong video camera hành trình đòi hỏi xem nhiều khung hình để xác định thời điểm có va chạm hoặc phương tiện ngã đổ. Nếu đưa lần lượt mọi khung hình đã lấy mẫu qua mô hình, chi phí suy luận có thể lớn ngay cả khi các khung hình gần nhau chứa thông tin tương tự.
