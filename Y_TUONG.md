@@ -15,7 +15,7 @@ Tình huống cần tìm là **phương tiện va chạm hoặc mất lái/ngã 
 
 - **Mục tiêu về hiệu quả:** Giảm số lần gọi CLIP và thời gian xử lý so với baseline quét tuần tự.
 - **Mục tiêu về kết quả:** Duy trì số clip đúng trong Top 5 trên cùng kho và cùng điều kiện đánh giá.
-- **Giả thuyết:** Điểm của một số frame đại diện có thể giúp ưu tiên đoạn video đáng kiểm tra, nhờ đó tìm được các clip liên quan mà không luôn phải quét hết 30 frame.
+- **Giả thuyết:** Điểm của một số frame đại diện có thể giúp ưu tiên đoạn video đáng kiểm tra, nhờ đó tìm được các clip liên quan mà không luôn phải quét hết 30 frame vì hiện tại data thử nghiệm mỗi video chỉ 5 giây nên khi cắt thành 30 frame tầm 0.17 giây mà một vụ tai nạn thường khung cảnh diễn ra thường từ 1-2 giây nên việc chia 30 frame này sẽ chứa được hình ảnh nếu có tai nạn sảy ra. Tuy nhiên với bộ dữ liệu video khác thì việc cắt video cần được tính toán lại để đáp ứng được có hình ảnh tai nạn trong vài frame.
 - **Điều kiện kiểm chứng:** Lợi ích về tốc độ phải được xem cùng precision@5, recall@5 và các ca bỏ sót. Điểm đại diện của một đoạn không được coi là bằng chứng chắc chắn về mọi frame bên trong đoạn đó.
 
 **Ngưỡng dừng τ là tham số do nhóm lựa chọn, không phải kết luận về nội dung ảnh.** Trong các lượt đã đo, nhóm đặt τ = 80% và dừng khi s(i) > τ. Mục đích là tiết kiệm thời gian khi đã tìm được frame có mức điểm đáp ứng yêu cầu. Có thể tăng τ nếu muốn điều kiện điểm nghiêm hơn, hoặc giảm τ để dễ đạt điều kiện và dừng sớm hơn. 80% chưa được khẳng định là ngưỡng tối ưu.
