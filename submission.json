@@ -1,11 +1,11 @@
 {
-  "schema": "day16-codex-v1",
+  "schema": "day16",
   "group_id": "",
   "track": "B",
-  "status": "draft",
+  "status": "in progress",
   "protocol": {
-    "pool": "",
-    "evaluation_unit": "image_or_clip",
+    "pool": "dataset",
+    "evaluation_unit": "image",
     "baseline": {
       "name": "",
       "seed": null
@@ -17,6 +17,6 @@
     "split_rule": "",
     "verification_rule": "",
     "k": null,
-    "scenario": ""
+    "scenario": "Động vật trên đường, hàng hoá cồng kềnh, hàng hoá/vật lạ trên đường, xe bị tai nạn"
   }
 }

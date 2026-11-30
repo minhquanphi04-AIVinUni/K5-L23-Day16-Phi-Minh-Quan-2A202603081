@@ -78,28 +78,95 @@ Kết quả ví dụ: precision@2 của đối chứng là **1/2 (50%)** và c�
 
 ## Khung báo cáo nộp bài
 
-Điền nội dung thật dưới từng mục sau.
+Trạng thái hiện tại: **chưa thực hiện thử nghiệm**. Các bảng minh chứng chỉ có tiêu đề; chưa có kết quả tìm kiếm hoặc xác minh thủ công. Giữ `submission.json` ở trạng thái `draft` trong khi chuẩn bị.
+
+### Danh sách tệp và cách điền
+
+| Tệp | Nội dung cần điền |
+| --- | --- |
+| `submission.json` | Mã nhóm, kho dữ liệu, đơn vị `image` hoặc `clip`, hai phương pháp, seed, quy tắc chia tập, tiêu chí xác minh, K và tình huống. |
+| `data_manifest.csv` | Một dòng cho mỗi mẫu; ghi nguồn, quyền sử dụng, vai trò và nhóm cảnh. |
+| `evidence/selected.csv` | K kết quả mỗi phương pháp; giữ nguyên năm cột của đề. |
+| `evidence/verification_criteria.csv` | Bảng hỗ trợ: tách mô tả tình huống thành từng tiêu chí quan sát, bằng chứng cần có và điều kiện đạt/không đạt. |
+| `evidence/review_log.csv` | Bảng hỗ trợ: ghi người kiểm, ngày kiểm, quyết định và bằng chứng cho từng mẫu đã xem. |
+| `evidence/error_analysis.csv` | Bảng hỗ trợ: mô tả ca sai, nguyên nhân dự kiến và bước kiểm chứng tiếp. |
+| `evidence/contributions.csv` | Bảng hỗ trợ: ghi công việc và sản phẩm thực tế của từng thành viên. |
+
+Bốn bảng hỗ trợ được thêm để tổ chức bài làm, không phải yêu cầu định dạng bổ sung của đề. Lưu CSV bằng UTF-8; nếu nội dung có dấu phẩy hoặc xuống dòng, đặt nội dung trong dấu ngoặc kép. Dùng ngày dạng `YYYY-MM-DD`.
+
+Chỉ ghi `verified=true` hoặc `verified=false` sau khi kiểm thủ công. Mẫu chưa kiểm không được xem là `false`. Mẫu xuất hiện ở cả hai phương pháp phải dùng cùng quyết định xác minh. `reference` cần dẫn đến bằng chứng cụ thể, ví dụ tệp, mốc thời gian trong clip hoặc mục báo cáo. Không đưa dữ liệu ví dụ ở phần trên vào kết quả thật.
 
 ### Vấn đề và nghiên cứu
 
 [Nêu phạm vi, giả thuyết, ít nhất một tài liệu kỹ thuật đáng tin cậy đã đọc và lý do chọn phương pháp.]
 
+- Tình huống cần tìm: [chưa chọn].
+- Đơn vị đánh giá (`image` hoặc `clip`): [chưa chọn].
+- Giả thuyết so sánh: [chưa xác định].
+- Đối chứng và phương pháp đề xuất: [chưa xác định].
+- Tài liệu đã đọc, đường dẫn và nội dung áp dụng: [chưa ghi nhận].
+- Tiêu chí quan sát: điền `evidence/verification_criteria.csv` và tóm tắt trong `protocol.verification_rule`.
+
 ### Dữ liệu và quyền sử dụng
 
 [Nêu lý do chọn dữ liệu, cách chia tập, số mẫu hoặc số cảnh và những giới hạn. Ghi quyền của dữ liệu, nhãn và mô hình nếu dùng. Nếu tự thu dữ liệu, mô tả cách xin đồng ý, bảo vệ người tham gia và giới hạn quyền xem. Ghi rõ nguồn nếu dùng dữ liệu diễn cảnh hoặc mô phỏng.]
+
+| Nội dung | Thông tin thực tế |
+| --- | --- |
+| Nguồn và phiên bản kho | Chưa chọn |
+| Số mẫu / số nhóm cảnh | Chưa thống kê |
+| Quy tắc chia tập và tránh trùng nhóm | Chưa xác định |
+| Quyền dùng dữ liệu, nhãn, mô hình | Chưa kiểm tra |
+| Phạm vi được chia sẻ | Chưa xác định |
+
+Ghi từng mẫu trong `data_manifest.csv`. Chốt cùng một kho ứng viên cho cả hai phương pháp trước khi so sánh.
 
 ### Cài đặt và chạy lại
 
 [Ghi phiên bản thư viện, lệnh hoặc thứ tự ô notebook, cấu hình và một bước có thể chạy lại khi demo.]
 
+- Môi trường và phiên bản thư viện: [chưa cài đặt].
+- Đường dẫn mã nguồn hoặc notebook: [chưa có].
+- Cách chuẩn bị dữ liệu: [chưa thực hiện].
+- Lệnh chạy đối chứng: [chưa có].
+- Lệnh chạy phương pháp đề xuất: [chưa có].
+- K và seed của mỗi phương pháp: [chưa chốt; cập nhật đồng thời trong `submission.json`].
+- Bước chạy lại khi demo: [chưa thực hiện].
+
 ### Đối chứng và kết quả
 
 [Nêu đối chứng, điều kiện so sánh, bảng kết quả, đơn vị đếm và đường dẫn tới bằng chứng. Ghi tử số và mẫu số với các tỷ lệ.]
+
+| Phương pháp | K | Số đã kiểm | Số đúng | precision@K | Số nhóm cảnh trong top-K |
+| --- | --- | --- | --- | --- | --- |
+| baseline | Chưa chốt | Chưa có | Chưa có | Chưa tính | Chưa thống kê |
+| proposed | Chưa chốt | Chưa có | Chưa có | Chưa tính | Chưa thống kê |
+
+Khi đã kiểm đủ K, ghi `số đúng / K` kèm tỷ lệ phần trăm. Nếu chưa kiểm đủ, ghi số đã kiểm và phần còn thiếu; chưa kết luận precision@K cuối cùng. Đếm nhóm cảnh theo `group_id` của manifest và ghi riêng số mẫu có nhóm `unknown`.
+
+Danh sách kết quả: `evidence/selected.csv`. Nhật ký xác minh: `evidence/review_log.csv`.
 
 ### Phân tích lỗi và bước tiếp theo
 
 [Mô tả ít nhất một ca sai hoặc một giới hạn của phương pháp. Nêu cách xử lý hoặc cách kiểm chứng tiếp.]
 
+Chưa có ca sai được quan sát vì chưa chạy thử nghiệm. Sau khi kiểm kết quả, điền `evidence/error_analysis.csv`; phân biệt nguyên nhân đã xác nhận và giả thuyết cần kiểm chứng.
+
 ### Demo và đóng góp
 
 [Ghi mỗi thành viên làm gì, bước đã demo và lời giải thích một ca sai. Nếu có thử thách bổ sung, dẫn tới phần minh chứng.]
+
+Chưa ghi nhận demo hoặc đóng góp của thành viên. Điền công việc thực tế trong `evidence/contributions.csv`.
+
+### Checklist trước khi nộp
+
+- [ ] Điền mã nhóm và toàn bộ cấu hình thử nghiệm trong `submission.json`.
+- [ ] Chọn cùng kho, cùng đơn vị đánh giá và cùng K cho hai phương pháp.
+- [ ] Hoàn thiện nguồn, quyền sử dụng và nhóm cảnh trong manifest.
+- [ ] Chạy hai phương pháp và ghi thứ hạng kết quả.
+- [ ] Kiểm thủ công các mẫu, lưu quyết định cùng bằng chứng.
+- [ ] Tính tỷ lệ kèm tử số/mẫu số và thống kê nhóm cảnh.
+- [ ] Viết phân tích lỗi hoặc giới hạn, tài liệu đã đọc và hướng chạy lại.
+- [ ] Ghi demo và đóng góp thực tế của từng thành viên.
+- [ ] Đổi trạng thái sang `completed` hoặc `partial` phù hợp với phần đã làm.
+- [ ] Kiểm tra người chấm có quyền truy cập repo và các bằng chứng liên kết.
