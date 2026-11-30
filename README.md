@@ -1,8 +1,8 @@
-# Day 16 · Đề B · Tìm tình huống hiếm từ mô tả
+# Day 16 · Đề B · Tìm tình huống hiếm từ mô tả - Nhóm Phí Minh Quân - 2A202603081
 
 ## Báo cáo thực nghiệm
 
-**Tên nhóm:** `labday16`. **Tên thành viên:** Đinh Quang Thắng; Lê Văn Trung Tính; Nguyễn Văn Hùng; Phí Minh Quân; Thạch Trung Đức.
+**Tên nhóm:** `Phi Minh Quan-2A202603081`. **Tên thành viên:** Đinh Quang Thắng; Lê Văn Trung Tính; Nguyễn Văn Hùng; Phí Minh Quân; Thạch Trung Đức.
 
 Trạng thái hiện tại: **đã hoàn thành phần thực nghiệm (completed)**. Báo cáo dùng kho 20 video và 600 frame đã tách. Phần đối chứng chính so baseline với phương pháp đề xuất hiện tại ở cùng cấu hình 30%; kết quả cấu hình 50% được lưu riêng trong mục lịch sử. Minh chứng chi tiết gồm đủ ba lượt và toàn bộ bộ đầu vào của từng lượt.
 

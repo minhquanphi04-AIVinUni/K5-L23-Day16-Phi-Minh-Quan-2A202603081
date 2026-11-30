@@ -1,6 +1,6 @@
 {
   "schema": "day16",
-  "group_id": "labday16",
+  "group_id": "Phi Minh Quan-2A202603081",
   "track": "B",
   "status": "completed",
   "protocol": {
@@ -15,8 +15,8 @@
       "seed": null
     },
     "split_rule": "Kho gồm 20 video và 600 frame trong dataset/videos_pool và dataset/frames_pool. Mặc định mỗi lượt chạy chọn ngẫu nhiên 10 video, không cố định seed, rồi cho baseline và phương pháp đề xuất dùng cùng bộ vừa chọn. Ba bộ đã ghi trong báo cáo là các lượt đo trước đó; cả ba lượt đều có minh chứng Top 5 và bộ đầu vào đầy đủ trong evidence/selected.csv và README. --replay 1/2/3 chỉ là tùy chọn đối chiếu số liệu cũ. --method initial dùng ngưỡng bỏ qua 50%; --method improved dùng 30%. Ngưỡng dừng điều chỉnh bằng --stop-threshold trong [0,1], cùng giá trị cho hai phương pháp; mặc định 0.8 tương ứng các số liệu đã đo.",
-    "verification_rule": "Nhãn true/false lấy từ phân loại vào hai thư mục accident và normal mà nhóm labday16 xác nhận, cùng các hồ sơ xác minh đã có; nguồn ghi trong evidence/review_log.csv. Đánh giá tình huống va chạm hoặc phương tiện ngã đổ. Các lượt đều ghi 10 video đầu vào, run_id và Top 5 từng phương pháp. Ngưỡng τ chỉ cho phép dừng tìm sớm, không thay thế nhãn nội dung.",
+    "verification_rule": "Nhãn true/false lấy từ phân loại vào hai thư mục accident và normal mà nhóm xác nhận, cùng các hồ sơ xác minh đã có; nguồn ghi trong evidence/review_log.csv. Đánh giá tình huống va chạm hoặc phương tiện ngã đổ. Các lượt đều ghi 10 video đầu vào, run_id và Top 5 từng phương pháp. Ngưỡng τ chỉ cho phép dừng tìm sớm, không thay thế nhãn nội dung.",
     "k": 5,
-    "scenario": "Tai nạn giao thông từ camera hành trình: phương tiện va chạm hoặc ngã đổ, thuộc nhóm phương tiện bị tai nạn trong guideline.md."
+    "scenario": "Tai nạn giao thông từ camera hành trình: phương tiện va chạm với người trên đường."
   }
 }

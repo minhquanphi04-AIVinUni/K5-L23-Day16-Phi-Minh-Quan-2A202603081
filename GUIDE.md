@@ -1,6 +1,6 @@
 # Thuyết minh ý tưởng: Tìm clip tai nạn bằng CLIP với cách chọn frame theo nhánh ưu tiên
 
-**Tên nhóm:** labday16  
+**Tên nhóm:** Phi Minh Quan-2A202603081  
 **Tên thành viên:** Đinh Quang Thắng; Lê Văn Trung Tính; Nguyễn Văn Hùng; Phí Minh Quân; Thạch Minh Vương.
 
 ### 1. Bài toán đặt ra
